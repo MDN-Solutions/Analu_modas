@@ -42,5 +42,5 @@ export const store: StoreConfig = {
   area: { district: 'Casa Caiada', city: 'Olinda', state: 'PE' },
   address: null,
   hours: null,
-  siteUrl: null,
+  siteUrl: 'https://analu-store-chi.vercel.app',
 };

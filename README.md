@@ -23,7 +23,7 @@ Tudo fica em **`src/config.ts`**. Só preencha com informação confirmada pela 
 | `whatsapp` | `null` | Todos os botões de contato e o "Consultar esta peça" passam a abrir o WhatsApp com a mensagem pronta. Hoje abrem o Direct do Instagram (a mensagem é copiada para colar). |
 | `address`  | `null` | A seção "Visite a loja" mostra endereço, "Como chegar", "Abrir no Google Maps" e o mapa (carregado só após clique). Entra também nos dados estruturados. |
 | `hours`    | `null` | Mostra o horário na seção "Visite a loja". |
-| `siteUrl`  | `null` | Gera canonical, `og:url` e `og:image` com URL absoluta. Preencha quando o domínio existir. |
+| `siteUrl`  | `https://analu-store-chi.vercel.app` | Gera canonical, `og:url` e `og:image` com URL absoluta. Preencha quando o domínio existir. |
 
 Peças e fotos: **`src/data/pieces.ts`**. Para nomear uma peça, preencha `name` (só com o nome que a loja usa).
 Categorias são agrupamentos visuais; ajuste os `tags` se a loja classificar diferente.
@@ -46,4 +46,4 @@ Categorias são agrupamentos visuais; ajuste os `tags` se a loja classificar dif
 3. Confirmar o uso das fotos e vídeos de campanha: parte do material parece ser de fornecedores/marcas.
    Screenshots de sites e perfis de terceiros **não** foram usados.
 4. Nomes das peças (hoje só o "Vestido Virgínia" tem nome, tirado da legenda da própria loja).
-5. Domínio do site (para `siteUrl`).
+5. Domínio próprio (se houver), para trocar o `siteUrl`.
